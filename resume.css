@@ -733,8 +733,8 @@ a {
     .Selfimg {
         width: 190px;
         top: auto;
-        right: 50%;
-        bottom: 55px;
+        right: 25%;
+        bottom: -5%;
         transform: translateX(50%)
     }
 
